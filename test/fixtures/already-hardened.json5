@@ -1,0 +1,13 @@
+// Already-hardened config — user has manually configured security
+{
+  agent: { model: "anthropic/claude-opus-4-6" },
+  tools: {
+    profile: "coding",
+    deny: ["gateway", "browser"],
+    exec: { security: "allowlist", ask: "always", askFallback: "deny" },
+    fs: { workspaceOnly: true },
+    elevated: { enabled: false },
+  },
+  agents: { defaults: { sandbox: { mode: "non-main" } } },
+  channels: { whatsapp: { allowFrom: ["+15555550123"] } },
+}

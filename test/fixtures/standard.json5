@@ -1,0 +1,20 @@
+// Standard config — some settings but no security hardening
+{
+  meta: { lastTouchedVersion: "2026.2.6-3" },
+  identity: { name: "Molty", emoji: "🦞" },
+  agent: {
+    workspace: "~/.openclaw/workspace",
+    model: { primary: "anthropic/claude-sonnet-4-5", fallbacks: ["openai/gpt-5-mini"] },
+    elevated: { enabled: true }, // top-level elevated (not the tools key)
+    heartbeat: { every: "30m" },
+  },
+  channels: {
+    whatsapp: { allowFrom: ["+15555550123"], dmPolicy: "pairing" },
+    telegram: { enabled: true, dmPolicy: "pairing" },
+  },
+  models: {
+    providers: {
+      openrouter: { apiKey: "env:OPENROUTER_API_KEY" },
+    },
+  },
+}

@@ -1,0 +1,5 @@
+// Minimal config — what most new users have
+{
+  agent: { model: "anthropic/claude-sonnet-4-5" },
+  channels: { whatsapp: { allowFrom: ["+15555550123"] } },
+}
